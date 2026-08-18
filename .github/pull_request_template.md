@@ -1,17 +1,22 @@
-## Description
-<!-- Briefly describe the changes introduced in this PR -->
+## 📌 Target Branch Verification
+> ⚠️ **IMPORTANT:** Check the base branch dropdown before submitting!
+- [ ] **Base branch is correct:**
+  - If this is a sub-task (`feat/...`), target **`feature/<milestone>`**
+  - If this is a completed milestone (`feature/...`), target **`test`**
+  - If this is a production release, target **`master`**
 
-## Related Milestone / Issue
-- Closes Issue: #
-- Milestone: 
+---
 
-## Pre-Merge Checklist
-- [ ] **Base Branch:** Verified this PR targets the correct `feature/<milestone>` branch (not default branch).
-- [ ] Code follows project standards and formatting rules.
-- [ ] Unit/Integration tests pass locally.
-- [ ] No temporary debugging code or console logs left behind.
+## 📝 Summary
+<!-- Provide a 1-2 sentence overview of what was built or fixed -->
 
-## Type of Change
-- [ ] New feature (`feat/`)
-- [ ] Bug fix (`fix/`)
-- [ ] Refactoring / Chore
+**Related Ticket / Issue:** #
+
+---
+
+## ✅ Developer Pre-Merge Checklist
+- [ ] **Up to Date:** Rebased or pulled latest changes from the target branch.
+- [ ] **Tested:** Verified locally and all automated tests pass.
+- [ ] **Clean Code:** Removed temporary `console.log`, `var_dump`, or debug code.
+- [ ] **Scope:** Changes are strictly scoped to this task (no unrelated refactoring).
+- [ ] **Self-Review:** Reviewed the "Files changed" diff tab before requesting a review.
