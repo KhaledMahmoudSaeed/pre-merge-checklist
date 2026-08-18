@@ -1,0 +1,27 @@
+name: Pull Request
+description: Standard PR template
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### ⚠️ Branch Routing Reminder
+        * **Sub-task (`feat/*`)** ➔ Target `feature/<milestone>`
+        * **Epic (`feature/*`)** ➔ Target `test`
+        * **Release** ➔ Target `master`
+  - type: textarea
+    id: description
+    attributes:
+      label: Description & Context
+      description: What does this PR do? Explain your changes here.
+      placeholder: Enter PR details...
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-Merge Verification
+      options:
+        - label: Base branch is verified and set correctly
+          required: true
+        - label: Local tests pass and temporary logs are removed
+          required: true
